@@ -73,7 +73,7 @@ class ButtonSplit extends DisabledTooltipMixin(FocusMixin(PropertyRequiredMixin(
 			margin-inline-start: 4px;
 		}
 		.menu-opener-focus-visible .main-action {
-			--d2l-button-padding-inline-end: calc(1.5rem - 4px);
+			--d2l-button-padding-inline-end: calc(1.8rem - 4px);
 			margin-inline-end: 4px;
 		}
 	`;

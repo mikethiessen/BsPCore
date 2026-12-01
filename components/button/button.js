@@ -40,8 +40,8 @@ class Button extends ButtonMixin(LitElement) {
 				font-family: inherit;
 				padding-block-end: 0;
 				padding-block-start: 0;
-				padding-inline-end: var(--d2l-button-padding-inline-end, 1.5rem);
-				padding-inline-start: var(--d2l-button-padding-inline-start, 1.5rem);
+				padding-inline-end: var(--d2l-button-padding-inline-end, 1.8rem);
+				padding-inline-start: var(--d2l-button-padding-inline-start, 1.8rem);
 				width: 100%;
 			}
 
